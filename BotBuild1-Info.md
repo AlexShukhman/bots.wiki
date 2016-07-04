@@ -4,7 +4,7 @@ Files labled bot build 1:
 * Are in python and javascript
 
 ## Stories
-* Make javascript work 
+* Make javascript work -done
 * Move to node.js
 * Allow access to outside JSONs
 * Allow a better output system
